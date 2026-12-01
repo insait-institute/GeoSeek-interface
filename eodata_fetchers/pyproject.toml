@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eodata_fetchers"
+version = "0.1.0"
+description = "The imagery library of GeoSeek: Sentinel-2, Landsat, Sentinel-1, MODIS and VIIRS pictures of any place and day."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=2.2.6",
+    "Pillow>=12.0.0",
+    "shapely>=2.1.2",
+    "pyproj>=3.7.1",
+    "rasterio>=1.4.4",
+    "affine",
+    "requests",
+    "loguru>=0.7.3",
+    "numcodecs>=0.13.1,<0.16",   # block-cache cells (Blosc/zstd); 0.16 made the Blosc helpers it uses private
+    # working set: STAC search + Planetary Computer signing
+    "pystac-client>=0.9.0",
+    "planetary-computer>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-timeout>=2.3",
+    "pyflakes>=3.2",
+]
+
+# The repo root *is* the package (flat layout, absolute `eodata_fetchers.*`
+# imports), so map the package name onto "." and list subpackages explicitly.
+[tool.setuptools]
+package-dir = { "eodata_fetchers" = "." }
+packages = [
+    "eodata_fetchers",
+    "eodata_fetchers.cache",
+    "eodata_fetchers.core",
+    "eodata_fetchers.discovery",
+    "eodata_fetchers.io",
+    "eodata_fetchers.modalities",
+    "eodata_fetchers.sources",
+    "eodata_fetchers.transforms",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,20 @@
+# GeoSeek web interface: the config. `make setup` copies this to config.toml; edit that copy. Everything it reads is
+# under ./data; everything it writes goes under this folder (cache/, logs/, votes/).
+# Any key can be overridden with an env var GEOSEEK_UI_<KEY>, e.g. GEOSEEK_UI_VOTES_DIR=/shared/votes.
+
+mode = "local"                      # local: your own machine, your own benchmark | server: the shared benchmark
+splits = ["./data/test.jsonl.gz"]     # the test set
+taxonomy = "./data/class_descriptions.json"
+start_points = "./data/ui_start_points.jsonl"   # the start point and day of each case
+log_dir = "./logs"                   # sessions (progress) + benchmark.json
+votes_dir = "./votes"                # <reviewer name>.jsonl, appended at every confirmed answer
+cache_dir = "./cache"                # served images, image tokens
+max_px = 1000
+fetch_timeout_s = 120
+scrubber_pad_days = [90, 30]
+basemap_tiles = ""                  # blank canvas: a basemap (terrain, coasts, rivers) would give the place away. Leave empty.
+basemap_subdomains = []
+basemap_attribution = ""
+
+[fetcher]
+eodata_cache = "./cache/eodata"      # the imagery library's cache (catalogue answers, raw pixels, tiles)

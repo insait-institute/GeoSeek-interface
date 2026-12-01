@@ -1,0 +1,18 @@
+# The backend config for models (copied to api/config.agent.toml on the first run): the web interface's backend as
+# its own process, with its own logs and answers, the test set and live imagery.
+mode = "local"
+splits = ["../data/test.jsonl.gz"]    # the benchmark's test split
+taxonomy = "../data/class_descriptions.json"
+start_points = "../data/ui_start_points.jsonl"   # the start point and day of each case
+log_dir = "./runs/sessions"   # every action of every case (the full trajectories)
+votes_dir = "./runs/votes"    # <model name>.jsonl, one line per answer
+cache_dir = "./runs/cache"    # served pictures and their tokens
+max_px = 1000                        # the picture size of the benchmark
+fetch_timeout_s = 120
+scrubber_pad_days = [90, 30]         # the days listed in the brief: day -90 to day +30
+basemap_tiles = ""                   # no basemap
+basemap_subdomains = []
+basemap_attribution = ""
+
+[fetcher]
+eodata_cache = "./runs/cache/eodata"   # the imagery library's cache

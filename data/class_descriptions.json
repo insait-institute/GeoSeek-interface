@@ -1,0 +1,96 @@
+{
+  "name": "GeoSeek effect and cause types",
+  "effect_classes": {
+    "smoke_haze_aerosol": {
+      "definition": "airborne particulate obscuring the surface or colouring the atmosphere.",
+      "cause_classes": {
+        "wildfire_agricultural_burning": {
+          "definition": "a wildfire, forest or grass fire, or deliberate agricultural or land-clearing burning"
+        },
+        "volcanic_eruption": {
+          "definition": "a volcanic eruption or degassing: ash, tephra, vog"
+        }
+      }
+    },
+    "water_inundation": {
+      "definition": "water covering ground that is normally dry, or a river, lake or reservoir visibly larger than its usual extent: a swollen sediment-laden channel, water across a valley floor or floodplain, fresh scour and deposition along the banks",
+      "cause_classes": {
+        "glacial_lake_outburst": {
+          "definition": "the sudden drainage of a glacial lake, subglacial water pocket or supraglacial lake when its ice, moraine or bedrock dam fails or is overtopped, releasing a flood wave down the valley below"
+        },
+        "dam": {
+          "definition": "the construction of a dam across a river: a reservoir that is absent before the dam is built fills the valley behind it"
+        },
+        "rain_storm_cyclone": {
+          "definition": "heavy rain, or a tropical cyclone and the rain it brings, falling on a catchment over hours to days until rivers overflow their banks or water stands on land that is normally dry"
+        },
+        "snowmelt": {
+          "definition": "seasonal snow on a mountain catchment melts and its water gives a river far downstream one of its biggest floods: the river's largest flow of the melt season is in its top tenth of years, after a winter with at least the usual snow"
+        }
+      }
+    },
+    "drifting_iceberg": {
+      "definition": "a large tabular iceberg afloat in polar waters -- a flat-topped slab of glacial ice kilometres to tens of kilometres long, surrounded by open water or sea ice, drifting away from the ice front it came from",
+      "cause_classes": {
+        "ice_shelf_calving": {
+          "definition": "the break-off of a large tabular slab from the floating front of an Antarctic ice shelf or outlet glacier along a rift, releasing it as a free-floating iceberg"
+        }
+      }
+    },
+    "oil_slick": {
+      "definition": "oil or sheen on the sea surface -- a dark, smooth streak or patch that damps the small waves, seen in radar as a dark feature and in sun glint as a darker or brighter one, kilometres to tens of kilometres long, released at sea",
+      "cause_classes": {
+        "vessel_discharge": {
+          "definition": "a ship releasing oil while underway (bilge water, tank washings, fuel), leaving a trail behind it along its course"
+        },
+        "offshore_installation_release": {
+          "definition": "oil released at an offshore oil and gas installation -- a platform, well, riser or nearby pipeline -- spreading from the installation across the sea surface"
+        }
+      }
+    },
+    "ship_traffic_disruption": {
+      "definition": "commercial ship traffic on a waterway disrupted beyond normal: halted (a waterway with far fewer moving commercial vessels than usual, or closed to traffic) or restricted (draught or depth limits, grouped or rationed lockings, reduced transits)",
+      "cause_classes": {
+        "fog": {
+          "definition": "dense fog over a waterway, its port approaches and the surrounding land and sea, thick enough that pilots stop boarding and vessel traffic is halted"
+        },
+        "river_flood": {
+          "definition": "a navigable river in flood, so high that the Corps of Engineers closes its locks to all traffic"
+        },
+        "water_shortage": {
+          "definition": "a waterway's water supply running short in a dry season -- its feeder reservoirs drawn down, its river low -- so that the navigation authority restricts navigation (draught limited, lockings grouped or rationed, traffic stopped)"
+        }
+      }
+    },
+    "road_traffic_disruption": {
+      "definition": "road traffic on a highway cut far below normal",
+      "cause_classes": {
+        "wildfire": {
+          "definition": "a wildfire that burns across or up to a highway, closing it"
+        },
+        "landslide": {
+          "definition": "a landslide released from a natural slope (mountain or valley side, scree) -- rockfall, earth slide, debris flow -- that reaches a road and closes it to all traffic; slides released from road cuts, road embankments or inside tunnels, and snow avalanches, slush flows and ice falls, are not this class"
+        }
+      }
+    },
+    "forest_clearing": {
+      "definition": "former closed forest where the trees are gone: no woody structure taller than about five metres remains where a canopy stood -- bare, blackened or scoured ground, ash, debris, fallen stems and low regrowth in place of the crowns, over at least half a hectare",
+      "cause_classes": {
+        "wildfire": {
+          "definition": "an unplanned vegetation fire that burned through the forest at stand-replacing severity, killing the canopy; prescribed burns are excluded"
+        },
+        "landslide": {
+          "definition": "a landslide -- slide, debris flow, mudflow or rockfall -- on a natural slope that stripped or buried the forest it moved through; slides on dumps, waste, tailings, quarries or mines, volcanic lahars, slides on flat ground, and slides of events that cleared forest event-wide (storm windthrow) are not this class"
+        }
+      }
+    },
+    "sediment_plume": {
+      "definition": "a plume of turbid, sediment-laden water spreading into the sea or a lake from a river mouth, brown or milky against the clearer water around it",
+      "cause_classes": {
+        "river_discharge": {
+          "definition": "a large river (>= 50 m wide, mouth below 66.5 deg latitude) running high: a discharge pulse in its own measured flow record, days at or above the river's 95th flow percentile"
+        }
+      }
+    }
+  }
+}

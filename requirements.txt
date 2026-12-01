@@ -1,0 +1,15 @@
+# Python 3.11+
+fastapi>=0.115
+uvicorn[standard]>=0.30
+httpx>=0.27
+numpy>=1.26
+pillow>=10
+pyproj>=3.6
+shapely>=2.0
+-e ./eodata_fetchers    # the imagery library, in this repository
+
+# tests and linting
+pytest>=8
+pytest-timeout>=2.3
+ruff>=0.6
+mypy>=1.10
